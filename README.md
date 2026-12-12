@@ -114,4 +114,4 @@ The tests run in digiemu on the real build, with the mod laid over the resumed O
   - FUNC + A on the FLTR page does nothing.
   - No fault.
 - `tests/cycles.py`: the table above.
-- **Not yet run on the unit.**
+- **Runs on a Digitakt mk1 (OS 1.54):** v0.2 has been flashed and works on the author's unit.
